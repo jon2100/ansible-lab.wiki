@@ -1,15 +1,14 @@
-For lab and not production usage
-Environment Setup
+# For lab and not production usage
+## Environment Setup
 
-5 VMs ESXi Hypervisor 6.7 2u
+### 5 VMs ESXi Hypervisor 6.7 2u
+* 8ball - Bastion RHEL 9 host (2vcpu, 4GB RAM, 40GB thin disk)
+* aaphub - Ansible Automation Platform Hub RHEL 8 (4vcpu, 8GB Ram, 30GB Thin disk1, 60GB Thin disk2 )
+* ctrlaap - Ansible Automation Platform Controller RHEL 8 (4vcpu, 8GB RAM,2 30GB thin disk)
+* pdbapp - Ansible Automation Platform DB PostgreSQL RHEL 8 (4vcpu, 8GB RAM, 30GB thin disk1, 200GB thin disk2)
+* eeaap - Anislbe Automation Platofrom Execution Environment RHEL 8 (4vcpu, 8GB RAM, 50GB thin disk1)
 
-    8ball - Bastion RHEL 9 host (2vcpu, 4GB RAM, 40GB thin disk)
-    aaphub - Ansible Automation Platform Hub RHEL 8 (4vcpu, 8GB Ram, 30GB Thin disk1, 60GB Thin disk2 )
-    ctrlaap - Ansible Automation Platform Controller RHEL 8 (4vcpu, 8GB RAM,2 30GB thin disk)
-    pdbapp - Ansible Automation Platform DB PostgreSQL RHEL 8 (4vcpu, 8GB RAM, 30GB thin disk1, 200GB thin disk2)
-    eeaap - Anislbe Automation Platofrom Execution Environment RHEL 8 (4vcpu, 8GB RAM, 50GB thin disk1)
-
-Setup passwordless login from Bastion to hosts
+### Setup passwordless login from Bastion to hosts
 
 ** Note this can be done with an Ansible playbook, but this is taking it from a fresh build, so Ansible is not setup yet.
 
@@ -72,7 +71,7 @@ AAP Hosts:
     sos (for RH support)
     mtr (network path troubleshooting)
 
-Install AAP
+### Install AAP
 
     Edit the inventory file located /opt/ansible-automation-platform/installer/inventory sudo or root will be needed.
 
