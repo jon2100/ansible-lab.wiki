@@ -123,10 +123,12 @@ If the connection is to AD, the following will need to be set for the values in 
     AUTH_LDAP_GROUP_TYPE_PARAMS: {"member_attr": "member", "name_attr": "cn"}
 
 For Debug, add this to the ldapextras.yml and rerun the setup
+- GALAXY_LDAP_LOGGING: True
 
-    GALAXY_LDAP_LOGGING: True
+For Nested Groups
+- auth_ldap_group_search_filter = 'objectClass=memberOf:1.2.840.113556.1.4.1941)'
 
-### Example ldapextras.yml 
+### Example: ldapextras.yml 
 ```
 #ldapextras.yml
 ---
